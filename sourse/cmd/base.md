@@ -13,7 +13,12 @@
  - `/time` - [⌛ Узнать дату продвижения](../beyonder/base.md#upseq)
  
  - `/kill` - [☠️ Потерять контроль](../beyonder/base.md#kill)
- 
+
+
+ - `/inventory` - [🎒 Просмотреть инвентарь](../items/base.md#inventory)
+
+ - `/items` - [📦 Просмотреть каталог предметов](../items/base.md#catalog)
+
 
 
  - `/organ` - [🏛️ Меню организаций](../organ/main.md#info)
@@ -58,5 +63,17 @@
  
  - `/help` - [📚 Получить справку](../another/base.md#help)
  
- - `/emodzi {эиодзи}` - [😀 Получить ID кастомного эмодзи](../another/base.md#emodzi)
+ - `/emodzi {эмодзи}` - [😀 Получить ID кастомного эмодзи](../another/base.md#emodzi)
+
+ - `/emoji {эмодзи}` - [😀 Получить ID кастомного эмодзи](../another/base.md#emodzi)
+
+ - `/ping` - Проверить задержку соединения с API
+
+ - `/mystate` - Показать текущее состояние и сохраненные данные команды
+
+ - `/mystateclear` - Очистить текущее состояние
+
+ - `/mystatepop {ключ}` - Удалить одно сохраненное значение состояния
+
+ - `/cancel` - Отменить текущее действие
  

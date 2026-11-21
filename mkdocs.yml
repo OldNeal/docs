@@ -7,21 +7,24 @@ site_url: https://oldneal.github.io/docs/
 nav:
   - 🏠 Главная: index.md
   - 🏁 Быстрый старт: start.md
-  - 🃏 Потусторонние: 
-    - 🏠 Основное: beyonder/base.md
-    - 📚 Вики: beyonder/wiki.md
-  - 🏛️ Организации: 
-    - 🏠 Основное: organ/main.md
-    - ⛩️ Стать участником: organ/start.md
-    - 🏯 Управление организацией: organ/myorgan.md
-    - 🎎 Упраление участниками: organ/members.md
-  - 📰 Газеты:
-    - 🏠 Основное: newspaper/main.md
-    - ✒️ Для редакторов: newspaper/editors.md
-    - 📝 Для авторов: newspaper/author.md
-    - 🗞 Для читателей: newspaper/readers.md
-  - ❔ Викторина: question/base.md
-  - 🔰 Другое: another/base.md
+  - 📖 Руководство:
+    - 🃏 Потусторонние: 
+      - 🏠 Основное: beyonder/base.md
+      - 📚 Вики: beyonder/wiki.md
+    - 🏛️ Организации: 
+      - 🏠 Основное: organ/main.md
+      - ⛩️ Стать участником: organ/start.md
+      - 🏯 Управление организацией: organ/myorgan.md
+      - 🎎 Упраление участниками: organ/members.md
+    - 📰 Газеты:
+      - 🏠 Основное: newspaper/main.md
+      - ✒️ Для редакторов: newspaper/editors.md
+      - 📝 Для авторов: newspaper/author.md
+      - 🗞 Для читателей: newspaper/readers.md
+    - ❔ Викторина: question/base.md
+    - 🔰 Другое: another/base.md
+    - 🎒 Предметы: items/base.md
+    - ⚡ Активность: activity/base.md
   - 📟 Команды: cmd/base.md
   - ⚖️ Документы:
     - 🔒 Политика конфиденциальности: documents/privacy.md
