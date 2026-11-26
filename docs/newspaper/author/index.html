@@ -995,7 +995,7 @@
   <a href="#setting_redact" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🔧 Редактирование
+        🧾 Редактирование через JSON
       
     </span>
   </a>
@@ -1454,8 +1454,21 @@
 <p>Либо использовать кнопки в карточке читателя.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/reader.png" data-title="Карточка читателя и действия редактора" data-desc-position="bottom"><img alt="Карточка читателя и действия редактора" src="../img/reader.png"></a></p>
 <h2 id="settings">⚙️ Настройки</h2>
-<p>Откройте карточку газеты и нажмите <code>⚙️ Настройки</code> или отправьте <code>/newspaper settings &lt;id_газеты&gt;</code>. Чтобы изменить настройки, отправьте новый JSON; кнопка <code>🔩 Сбросить</code> возвращает настройки по умолчанию.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings.png" data-title="Настройки газеты" data-desc-position="bottom"><img alt="Настройки газеты" src="../img/settings.png"></a></p>
+<p>Откройте карточку газеты и нажмите <code>⚙️ Настройки</code> или отправьте <code>/newspaper settings &lt;id_газеты&gt;</code>. В меню можно менять параметры отдельными кнопками. После выбора кнопки бот попросит ввести новое значение.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-buttons.png" data-title="Настройки газеты с кнопками" data-desc-position="bottom"><img alt="Настройки газеты с кнопками" src="../img/settings-buttons.png"></a></p>
+<p>Доступны следующие параметры:</p>
+<ul>
+<li><code>📔 Стартовый ранг</code> — ранг, который получает новый читатель;</li>
+<li><code>🖋️ Ранг редактора</code> — минимальный ранг для редакторских действий;</li>
+<li><code>📰 Название</code> — название газеты;</li>
+<li><code>😀 Эмодзи</code> и <code>🆔 ID кастомного эмодзи</code> — значок газеты;</li>
+<li><code>📝 Описание</code> — описание газеты.</li>
+</ul>
+<p>Кнопка <code>🔩 Сбросить</code> возвращает настройки по умолчанию. Для ручного изменения всех параметров оставлена кнопка <code>🧾 Редактировать через JSON</code>.</p>
+<details class="note">
+<summary>Старый вид меню настроек</summary>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings.png" data-title="Старый вид настроек газеты" data-desc-position="bottom"><img alt="Старый вид настроек газеты" src="../img/settings.png"></a></p>
+</details>
 <details class="note">
 <summary>JSON-вид настроек</summary>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
@@ -1468,8 +1481,8 @@
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="p">}</span>
 </span></code></pre></div>
 </details>
-<h3 id="setting_redact">🔧 Редактирование</h3>
-<p>Чтобы редактировать настройки нажмите на кнопку <code>✒️ Изменить</code>:</p>
+<h3 id="setting_redact">🧾 Редактирование через JSON</h3>
+<p>Чтобы изменить несколько параметров сразу или отредактировать настройки вручную, нажмите <code>🧾 Редактировать через JSON</code>:</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/setting_redact.png" data-title="Вводим новые настройки" data-desc-position="bottom"><img alt="Вводим новые настройки" src="../img/setting_redact.png"></a></p>
 <p>Чтобы изменить параметры, важно отправлять параметры в виде словаря (из Python):</p>
 <ol>

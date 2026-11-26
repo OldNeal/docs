@@ -818,7 +818,7 @@
   <a href="#setting_redact" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🔧 Редактирование
+        🧾 Редактирование через JSON
       
     </span>
   </a>
@@ -1556,8 +1556,52 @@
 <p>Для этого нажмите на кнопку <code>👑 Захватить власть</code> в карточке организации или используйте команду <code>/organ capture</code>: </p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/capture2.png" data-title="Вы теперь главарь" data-desc-position="bottom"><img alt="Вы теперь главарь" src="../img/capture2.png"></a></p>
 <h2 id="setting">⚙️ Настройки</h2>
-<p>Чтобы открыть меню настроек, используйте команду <code>/organ setting</code>: </p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/setting.png" data-title="Настройки организации" data-desc-position="bottom"><img alt="Настройки организации" src="../img/setting.png"></a></p>
+<p>Чтобы открыть меню настроек, нажмите <code>⚙️ Настройки</code> в карточке организации или используйте команду <code>/organ setting</code>.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-buttons.png" data-title="Настройки организации с кнопками" data-desc-position="bottom"><img alt="Настройки организации с кнопками" src="../img/settings-buttons.png"></a></p>
+<p>Каждая кнопка открывает изменение отдельного параметра. После нажатия бот попросит ввести новое значение.</p>
+<table>
+<thead>
+<tr>
+<th>Кнопка</th>
+<th>Что меняет</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>👁️ Видимость организации</code></td>
+<td>Доступность карточки организации для пользователей вне неё</td>
+</tr>
+<tr>
+<td><code>🔒 Приватный вход</code></td>
+<td>Возможность вступать в организацию</td>
+</tr>
+<tr>
+<td><code>📔 Стартовый ранг</code></td>
+<td>Ранг, который получает новый участник</td>
+</tr>
+<tr>
+<td><code>📊 Изменять ранг</code>, <code>🖋️ Изменять титул</code>, <code>🚷 Выгонять</code></td>
+<td>Минимальный ранг, которому разрешено это действие</td>
+</tr>
+<tr>
+<td><code>⚙️ Редактирование настроек</code></td>
+<td>Минимальный ранг, которому разрешено менять настройки</td>
+</tr>
+<tr>
+<td><code>🏛️ Название</code>, <code>😀 Эмодзи</code>, <code>🆔 ID кастомного эмодзи</code>, <code>📝 Описание</code></td>
+<td>Внешний вид и описание организации</td>
+</tr>
+<tr>
+<td><code>🏅 Названия рангов</code></td>
+<td>Названия последовательностей рангов</td>
+</tr>
+</tbody>
+</table>
+<p>У кнопок видимости и входа значения включаются и выключаются. Для параметров ранга укажите число от 0 до 9. Кнопка <code>🔩 Сбросить по умолчанию</code> возвращает стандартные настройки. Чтобы изменить несколько параметров одним сообщением, нажмите <code>🧾 Редактировать через JSON</code>.</p>
+<details class="note">
+<summary>Старый вид меню настроек</summary>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/setting.png" data-title="Старый вид настроек организации" data-desc-position="bottom"><img alt="Старый вид настроек организации" src="../img/setting.png"></a></p>
+</details>
 <details class="note">
 <summary>JSON-вид настроек</summary>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
@@ -1587,8 +1631,8 @@
 </span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="p">}</span>
 </span></code></pre></div>
 </details>
-<h3 id="setting_redact">🔧 Редактирование</h3>
-<p>Чтобы редактировать настройки нажмите на кнопку <code>✒️ Изменить</code>:</p>
+<h3 id="setting_redact">🧾 Редактирование через JSON</h3>
+<p>Чтобы изменить несколько параметров сразу или отредактировать настройки вручную, нажмите <code>🧾 Редактировать через JSON</code>:</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/setting_redact.png" data-title="Вводим новые настройки" data-desc-position="bottom"><img alt="Вводим новые настройки" src="../img/setting_redact.png"></a></p>
 <p>После этого нужно отправить новые параметры, к примеру вводим это <code>{"start_rank": 7}</code>:</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/setting_redact2.png" data-title="Видим изменения в поле &quot;start_rank&quot;" data-desc-position="bottom"><img alt="Видим изменения в поле &quot;start_rank&quot;" src="../img/setting_redact2.png"></a></p>
