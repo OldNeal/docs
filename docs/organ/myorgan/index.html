@@ -803,6 +803,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#delete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🗑️ Удаление организации
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#setting" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1555,10 +1566,14 @@
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/capture.png" data-title="Организация без Главы" data-desc-position="bottom"><img alt="Организация без Главы" src="../img/capture.png"></a></p>
 <p>Для этого нажмите на кнопку <code>👑 Захватить власть</code> в карточке организации или используйте команду <code>/organ capture</code>: </p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/capture2.png" data-title="Вы теперь главарь" data-desc-position="bottom"><img alt="Вы теперь главарь" src="../img/capture2.png"></a></p>
+<h2 id="delete">🗑️ Удаление организации</h2>
+<p>Начиная с версии 0.13.3 глава может удалить организацию, если остался её единственным участником. Откройте карточку организации, нажмите <code>🗑️ Удалить организацию</code> и подтвердите действие кнопкой <code>✅ Да, удалить</code>. Удаление необратимо.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/delete-confirm.png" data-title="Подтверждение удаления организации" data-desc-position="bottom"><img alt="Подтверждение удаления организации" src="../img/delete-confirm.png"></a></p>
 <h2 id="setting">⚙️ Настройки</h2>
 <p>Чтобы открыть меню настроек, нажмите <code>⚙️ Настройки</code> в карточке организации или используйте команду <code>/organ setting</code>.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-buttons.png" data-title="Настройки организации с кнопками" data-desc-position="bottom"><img alt="Настройки организации с кнопками" src="../img/settings-buttons.png"></a></p>
-<p>Каждая кнопка открывает изменение отдельного параметра. После нажатия бот попросит ввести новое значение.</p>
+<p>В версии 0.14 под параметрами появились кнопки групп <code>Основные</code>, <code>Права</code> и <code>Внешний вид</code>. Галочка обозначает открытую группу.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-groups-guide.png" data-title="Настройки организации, вкладка «Основные» в версии 0.14" data-desc-position="bottom"><img alt="Настройки организации, вкладка «Основные» в версии 0.14" src="../img/settings-groups-guide.png"></a></p>
+<p>Нажмите на параметр и следуйте подсказке бота.</p>
 <table>
 <thead>
 <tr>
@@ -1568,7 +1583,7 @@
 </thead>
 <tbody>
 <tr>
-<td><code>👁️ Видимость организации</code></td>
+<td><code>Скрыть инфу</code></td>
 <td>Доступность карточки организации для пользователей вне неё</td>
 </tr>
 <tr>
@@ -1593,14 +1608,14 @@
 </tr>
 <tr>
 <td><code>🏅 Названия рангов</code></td>
-<td>Названия последовательностей рангов</td>
+<td>Открывает отдельное меню с названиями для каждого ранга</td>
 </tr>
 </tbody>
 </table>
-<p>У кнопок видимости и входа значения включаются и выключаются. Для параметров ранга укажите число от 0 до 9. Кнопка <code>🔩 Сбросить по умолчанию</code> возвращает стандартные настройки. Чтобы изменить несколько параметров одним сообщением, нажмите <code>🧾 Редактировать через JSON</code>.</p>
+<p>У параметров видимости и входа два значения. Для параметров ранга используйте числа от 0 до 9. Кнопка <code>🔩 Сбросить группу</code> возвращает стандартные значения текущей группы, а <code>🔩 Сбросить по умолчанию</code> сбрасывает все группы. Для отдельных полей доступна кнопка <code>🔩 Сбросить параметр</code>.</p>
 <details class="note">
-<summary>Старый вид меню настроек</summary>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/setting.png" data-title="Старый вид настроек организации" data-desc-position="bottom"><img alt="Старый вид настроек организации" src="../img/setting.png"></a></p>
+<summary>Меню настроек в версии 0.13</summary>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-buttons.png" data-title="Настройки организации в версии 0.13" data-desc-position="bottom"><img alt="Настройки организации в версии 0.13" src="../img/settings-buttons.png"></a></p>
 </details>
 <details class="note">
 <summary>JSON-вид настроек</summary>
@@ -1632,7 +1647,9 @@
 </span></code></pre></div>
 </details>
 <h3 id="setting_redact">🧾 Редактирование через JSON</h3>
-<p>Чтобы изменить несколько параметров сразу или отредактировать настройки вручную, нажмите <code>🧾 Редактировать через JSON</code>:</p>
+<p>Нажмите <code>🧾 Редактировать через JSON</code>, чтобы открыть текущие настройки.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-json.png" data-title="Текущие настройки организации в JSON" data-desc-position="bottom"><img alt="Текущие настройки организации в JSON" src="../img/settings-json.png"></a></p>
+<p>Нажмите <code>✏️ Изменить через JSON</code>, чтобы ввести новые параметры.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/setting_redact.png" data-title="Вводим новые настройки" data-desc-position="bottom"><img alt="Вводим новые настройки" src="../img/setting_redact.png"></a></p>
 <p>После этого нужно отправить новые параметры, к примеру вводим это <code>{"start_rank": 7}</code>:</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/setting_redact2.png" data-title="Видим изменения в поле &quot;start_rank&quot;" data-desc-position="bottom"><img alt="Видим изменения в поле &quot;start_rank&quot;" src="../img/setting_redact2.png"></a></p>

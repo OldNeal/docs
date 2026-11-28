@@ -1078,6 +1078,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="📝 Мои вопросы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#edit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✏️ Изменить свой вопрос
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1096,6 +1113,17 @@
     <span class="md-ellipsis">
       
         ➕ Создать вопрос
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#moderation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Модерация заявок
       
     </span>
   </a>
@@ -1416,11 +1444,13 @@
 <p>Откройте раздел кнопкой <code>📯 Викторина</code> в главном меню или командой <code>/question</code>. Раздел работает в личном чате с ботом.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/menu.png" data-title="Меню вопросов" data-desc-position="bottom"><img alt="Меню вопросов" src="../img/menu.png"></a></p>
 <h2 id="random">🎲 Ответить на случайный вопрос</h2>
-<p>Нажмите <code>🎲 Ответить на случайный вопрос</code> или отправьте <code>/question random</code>. Бот покажет вопрос и четыре варианта ответа. Выберите вариант, чтобы узнать, верно ли вы ответили.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/random.png" data-title="Cлучайный вопрос" data-desc-position="bottom"><img alt="Cлучайный вопрос" src="../img/random.png"></a></p>
+<p>Нажмите <code>🎲 Ответить на случайный вопрос</code> или отправьте <code>/question random</code>. В версии 0.14 бот сначала предложит выбрать сложность от 1 до 10. Затем он покажет вопрос и четыре варианта ответа. Выберите вариант, чтобы узнать, верно ли вы ответили.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/difficulty-guide.png" data-title="Выбор сложности вопроса от 1 до 10" data-desc-position="bottom"><img alt="Выбор сложности вопроса от 1 до 10" src="../img/difficulty-guide.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/random-0.14.png" data-title="Случайный вопрос со сложностью и тегами в версии 0.14" data-desc-position="bottom"><img alt="Случайный вопрос со сложностью и тегами в версии 0.14" src="../img/random-0.14.png"></a></p>
 <p>После ответа можно перейти к следующему вопросу или вернуться в меню.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/correct-answer.png" data-title="Бот начислил очки активности за правильный ответ" data-desc-position="bottom"><img alt="Бот начислил очки активности за правильный ответ" src="../img/correct-answer.png"></a></p>
 <h2 id="timer">⏱ Таймер ответа</h2>
-<p>На случайный вопрос даётся 1 минута.
+<p>На случайный вопрос даётся 1 минута с момента его появления.
 Вопрос можно закрыть кнопкой <code>↩️ Отказаться отвечать</code>, однако это засчитывается как неправильный ответ.</p>
 <p>Если время закончится, бот также засчитает ответ неправильным и покажет сообщение <code>Время закончилось</code>.
 После выбора варианта викторина завершается и таймер отменяется.</p>
@@ -1435,24 +1465,31 @@
 <h2 id="mine">📝 Мои вопросы</h2>
 <p>Нажмите <code>📝 Мои вопросы</code> или отправьте <code>/question mine</code>, чтобы посмотреть созданные вами вопросы. Выберите вопрос в списке, чтобы открыть его и посмотреть статистику ответов.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/mine.png" data-title="Ваши вопросы" data-desc-position="bottom"><img alt="Ваши вопросы" src="../img/mine.png"></a></p>
+<h3 id="edit">✏️ Изменить свой вопрос</h3>
+<p>В версии 0.14 откройте опубликованный вопрос в разделе <code>📝 Мои вопросы</code> и нажмите <code>✏️ Изменить вопрос</code>. Выберите нужные поля, проверьте изменения и нажмите <code>✅ Отправить на модерацию</code>. Бот обновит опубликованный вопрос после одобрения модератором.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/published-question.png" data-title="Карточка опубликованного вопроса с кнопкой редактирования" data-desc-position="bottom"><img alt="Карточка опубликованного вопроса с кнопкой редактирования" src="../img/published-question.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/edit-review.png" data-title="Проверка изменений вопроса перед отправкой на модерацию" data-desc-position="bottom"><img alt="Проверка изменений вопроса перед отправкой на модерацию" src="../img/edit-review.png"></a></p>
 <h2 id="stats">📊 Моя статистика</h2>
 <p>Нажмите <code>📊 Моя статистика</code> или отправьте <code>/question stats</code>, чтобы посмотреть свою статистику ответов.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/stats.png" data-title="Cтатистика пользователя" data-desc-position="bottom"><img alt="Cтатистика пользователя" src="../img/stats.png"></a></p>
 <p>Статистика показывает общее число ответов, количество правильных и неправильных ответов, а также точность в процентах.</p>
 <h2 id="create">➕ Создать вопрос</h2>
-<p>Нажмите <code>➕ Создать вопрос</code> или отправьте <code>/question create</code>. Бот попросит по очереди указать текст вопроса, описание (или <code>-</code>, чтобы пропустить), правильные и неправильные варианты ответа. Для неправильных вариантов нужно указать не менее трёх.</p>
+<p>Нажмите <code>➕ Создать вопрос</code> или отправьте <code>/question create</code>. Бот попросит по очереди указать текст вопроса, описание (или <code>-</code>, чтобы пропустить), правильные и неправильные варианты ответа. Укажите хотя бы один правильный и не менее трёх неправильных вариантов.</p>
+<p>В версии 0.14 после описания укажите сложность целым числом от 1 до 10. Затем отправьте теги, по одному на строку, или отправьте <code>-</code>, чтобы пропустить этот шаг.</p>
 <blockquote>
 <p>❗Ответы нужно отправлять одним сообщением, каждый ответ с новой строки. Если всего ответов больше 4, то бот высветит 1 правильное и 3 неправильных, выбрав их случайно.</p>
 </blockquote>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/send.png" data-title="Отправка на модерацию" data-desc-position="bottom"><img alt="Отправка на модерацию" src="../img/send.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/send.png" data-title="Проверка вопроса со сложностью и тегами перед созданием в версии 0.14" data-desc-position="bottom"><img alt="Проверка вопроса со сложностью и тегами перед созданием в версии 0.14" src="../img/send.png"></a></p>
 <p>Перед отправкой можно проверить вопрос и изменить любое поле. После подтверждения заявка отправится на модерацию; результат придёт в личный чат с ботом.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/create.png" data-title="Cоздание вопроса" data-desc-position="bottom"><img alt="Cоздание вопроса" src="../img/create.png"></a></p>
 <p>Если вам откажут в создании, в сообщении будет указана причина.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/dontcreate.png" data-title="Вопрос не создан" data-desc-position="bottom"><img alt="Вопрос не создан" src="../img/dontcreate.png"></a></p>
 <p>Перед отправкой вопрос можно создать анонимно или указать свой профиль в заявке модерации.
 Модератор может одобрить вопрос, отклонить его с причиной или изменить любое поле перед публикацией.</p>
+<h2 id="moderation">Модерация заявок</h2>
+<p>Отправьте <code>/pending_questions</code> в чате модерации, чтобы открыть список заявок на создание вопросов. Команда доступна администраторам этого чата начиная с версии 0.13.4. В 0.13.6 появилась кнопка <code>🔄 Обновить список</code>, а в 0.14 в списке также отображаются заявки на редактирование. Нажмите на текст вопроса, чтобы перейти к заявке.</p>
 <h2 id="json">📋 Создать несколько вопросов через JSON</h2>
-<p>Нажмите <code>📋 Создать через JSON</code> или отправьте <code>/question json</code>.
+<p>Отправьте <code>/question json</code>. В версиях, где кнопка <code>📋 Создать через JSON</code> доступна, можно нажать её в меню.
 Бот попросит отправить JSON-объект или массив объектов.</p>
 <p>Каждый объект должен содержать поля:</p>
 <ul>
@@ -1461,6 +1498,7 @@
 <li><code>incorrect_answers</code> - массив минимум с тремя неправильными ответами;</li>
 <li><code>description</code> - необязательное описание.</li>
 </ul>
+<p>Версия 0.14 также принимает <code>difficulty</code> (целое число от 1 до 10) и <code>tags</code> (массив строк).</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"body"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Кем был Клейн Моретти?"</span><span class="p">,</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Вопрос по сюжету новеллы"</span><span class="p">,</span>
@@ -1488,7 +1526,7 @@
 </span></code></pre></div>
 <p>При отправке такого массива бот обработает каждый объект отдельно и создаст для каждого вопроса собственную заявку на модерацию.</p>
 <blockquote>
-<p>💡 Можно обратиться к ИИ и попросить преобразовать ваши обычные вопросы и варианты ответов в JSON-текст нужного формата. Полученный текст нужно проверить, скопировать целиком и отправить боту после выбора <code>📋 Создать через JSON</code>.</p>
+<p>💡 Можно попросить ИИ преобразовать вопросы и ответы в JSON нужного формата. Проверьте результат и отправьте JSON целиком после команды <code>/question json</code>.</p>
 </blockquote>
 <h2 id="rules">⚖️ Правила создания вопросов</h2>
 <ul>

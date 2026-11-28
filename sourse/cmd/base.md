@@ -52,6 +52,12 @@
 
  - `/question` - [❔ Викторина](../question/base.md)
 
+ - `/question random` — [Начать случайный вопрос](../question/base.md#random)
+
+ - `/pending_questions` — [Показать модератору список необработанных заявок](../question/base.md#moderation)
+
+ - `/activity_reset`, `/activity_reset_global` — [Сбросить лимиты очков активности](../activity/base.md#reset)
+
 
  - `/user` - [👤 Получить карточку пользователя](../another/base.md#user)
  
@@ -76,4 +82,3 @@
  - `/mystatepop {ключ}` - Удалить одно сохраненное значение состояния
 
  - `/cancel` - Отменить текущее действие
- 

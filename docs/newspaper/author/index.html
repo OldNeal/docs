@@ -1062,7 +1062,7 @@
   <a href="#setting_paremetr_editor_rank" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ✒️ Ранг Редатора
+        ✒️ Ранг редактора
       
     </span>
   </a>
@@ -1084,6 +1084,17 @@
     <span class="md-ellipsis">
       
         👑 Передача газеты
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#delete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🗑️ Удаление газеты
       
     </span>
   </a>
@@ -1455,7 +1466,8 @@
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/reader.png" data-title="Карточка читателя и действия редактора" data-desc-position="bottom"><img alt="Карточка читателя и действия редактора" src="../img/reader.png"></a></p>
 <h2 id="settings">⚙️ Настройки</h2>
 <p>Откройте карточку газеты и нажмите <code>⚙️ Настройки</code> или отправьте <code>/newspaper settings &lt;id_газеты&gt;</code>. В меню можно менять параметры отдельными кнопками. После выбора кнопки бот попросит ввести новое значение.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-buttons.png" data-title="Настройки газеты с кнопками" data-desc-position="bottom"><img alt="Настройки газеты с кнопками" src="../img/settings-buttons.png"></a></p>
+<p>В версии 0.14 настройки разделены на группы <code>Основные</code>, <code>Права</code> и <code>Внешний вид</code>. Переключайтесь между ними кнопками под параметрами. Галочка обозначает открытую группу.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-groups-guide.png" data-title="Настройки газеты, вкладка «Внешний вид» в версии 0.14" data-desc-position="bottom"><img alt="Настройки газеты, вкладка «Внешний вид» в версии 0.14" src="../img/settings-groups-guide.png"></a></p>
 <p>Доступны следующие параметры:</p>
 <ul>
 <li><code>📔 Стартовый ранг</code> — ранг, который получает новый читатель;</li>
@@ -1464,10 +1476,10 @@
 <li><code>😀 Эмодзи</code> и <code>🆔 ID кастомного эмодзи</code> — значок газеты;</li>
 <li><code>📝 Описание</code> — описание газеты.</li>
 </ul>
-<p>Кнопка <code>🔩 Сбросить</code> возвращает настройки по умолчанию. Для ручного изменения всех параметров оставлена кнопка <code>🧾 Редактировать через JSON</code>.</p>
+<p>Кнопка <code>🔩 Сбросить группу</code> восстанавливает значения текущей группы. Кнопка <code>🔩 Сбросить</code> сбрасывает настройки газеты целиком. Для отдельных полей доступна кнопка <code>🔩 Сбросить параметр</code>.</p>
 <details class="note">
-<summary>Старый вид меню настроек</summary>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings.png" data-title="Старый вид настроек газеты" data-desc-position="bottom"><img alt="Старый вид настроек газеты" src="../img/settings.png"></a></p>
+<summary>Меню настроек в версии 0.13</summary>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-buttons.png" data-title="Настройки газеты в версии 0.13" data-desc-position="bottom"><img alt="Настройки газеты в версии 0.13" src="../img/settings-buttons.png"></a></p>
 </details>
 <details class="note">
 <summary>JSON-вид настроек</summary>
@@ -1482,7 +1494,9 @@
 </span></code></pre></div>
 </details>
 <h3 id="setting_redact">🧾 Редактирование через JSON</h3>
-<p>Чтобы изменить несколько параметров сразу или отредактировать настройки вручную, нажмите <code>🧾 Редактировать через JSON</code>:</p>
+<p>Нажмите <code>🧾 Редактировать через JSON</code>, чтобы открыть текущие настройки.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-json.png" data-title="Текущие настройки газеты в JSON" data-desc-position="bottom"><img alt="Текущие настройки газеты в JSON" src="../img/settings-json.png"></a></p>
+<p>Нажмите <code>✏️ Изменить через JSON</code>, чтобы ввести новые параметры.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/setting_redact.png" data-title="Вводим новые настройки" data-desc-position="bottom"><img alt="Вводим новые настройки" src="../img/setting_redact.png"></a></p>
 <p>Чтобы изменить параметры, важно отправлять параметры в виде словаря (из Python):</p>
 <ol>
@@ -1516,7 +1530,7 @@
 </blockquote>
 <h3 id="setting_all_paremetrs">🔩 Все Параметры</h3>
 <h5 id="setting_paremetr_name">🔖 Название</h5>
-<p>Чтобы изменить название организации используйте этот шаблон:</p>
+<p>Изменение названия газеты.</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span><span class="nt">"name"</span><span class="p">:</span><span class="s2">"новое название"</span><span class="p">}</span>
 </span></code></pre></div>
 <h5 id="setting_paremetr_emodzi">😀 Эмодзи</h5>
@@ -1538,7 +1552,7 @@
 <div class="language-json highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">{</span><span class="nt">"description"</span><span class="p">:</span><span class="s2">"новое описание"</span><span class="p">}</span>
 </span></code></pre></div>
 <h5 id="setting_paremetr_start_rank">🏁 Начальный ранг</h5>
-<p>При входе в организацию дается ранг указанный в этом параметре. По умолчанию Читатель.</p>
+<p>Подписавшийся пользователь получает указанный здесь ранг. По умолчанию это Читатель.</p>
 <blockquote>
 <p>❗Важно:
    - Читатель - ранг 2
@@ -1551,13 +1565,17 @@
 <blockquote>
 <p>❗Важно указывать числовое представление ранга.</p>
 </blockquote>
-<h5 id="setting_paremetr_editor_rank">✒️ Ранг Редатора</h5>
+<h5 id="setting_paremetr_editor_rank">✒️ Ранг редактора</h5>
 <p>Чтобы изменить ранг для использования команды /notify используйте этот шаблон:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="p">{</span><span class="nt">"editor_rank"</span><span class="p">:</span><span class="err">ранг</span><span class="p">}</span>
 </span></code></pre></div>
 <h2 id="give">👑 Передача газеты</h2>
 <p>В списке читателей выберите пользователя и нажмите <code>👑 Передать газету</code>, затем подтвердите действие.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/give.png" data-title="Подтверждение передачи газеты" data-desc-position="bottom"><img alt="Подтверждение передачи газеты" src="../img/give.png"></a></p>
+<h2 id="delete">🗑️ Удаление газеты</h2>
+<p>Начиная с версии 0.13.3 автор может удалить газету, если он её единственный читатель. Откройте карточку газеты, нажмите <code>🗑️ Удалить газету</code> и подтвердите действие кнопкой <code>✅ Да, удалить</code>. Удаление необратимо.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/author-card.png" data-title="Карточка газеты для автора, который остался единственным читателем" data-desc-position="bottom"><img alt="Карточка газеты для автора, который остался единственным читателем" src="../img/author-card.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/delete-confirm.png" data-title="Подтверждение удаления газеты" data-desc-position="bottom"><img alt="Подтверждение удаления газеты" src="../img/delete-confirm.png"></a></p>
 
 
 

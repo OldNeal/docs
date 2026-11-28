@@ -1431,17 +1431,39 @@
 <p>Чтобы открыть карточку своего аккаунта используйте команду <code>/user</code>. Чтобы посмотреть по внутреннему ID, укажите его после команды: <code>/user {user_id}</code>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/user.png" data-title="Карточка пользователя" data-desc-position="bottom"><img alt="Карточка пользователя" src="../img/user.png"></a></p>
 <h2 id="settings">⚙️ Настройки аккаунта</h2>
-<p>В настройках аккаунта параметры меняются отдельными кнопками: выберите нужный пункт и следуйте подсказке бота. Откройте их из карточки аккаунта.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-buttons.png" data-title="Настройки аккаунта с кнопками" data-desc-position="bottom"><img alt="Настройки аккаунта с кнопками" src="../img/settings-buttons.png"></a></p>
-<ul>
-<li><code>🔔 Получать уведомления</code> — включить или отключить уведомления;</li>
-<li><code>👻 Эфемерные сообщения</code> — включить или отключить этот режим сообщений;</li>
-<li><code>📰 Статьи</code> — изменить настройку статей;</li>
-<li><code>🙈 Скрыть из топа</code> — включить или отключить отображение в топе;</li>
-<li><code>🪪 Имя</code> — изменить отображаемое имя;</li>
-<li><code>😀 Эмодзи</code> и <code>🆔 ID кастомного эмодзи</code> — выбрать эмодзи аккаунта.</li>
-</ul>
-<p>Кнопка <code>🔩 Сбросить по умолчанию</code> восстанавливает стандартные значения. Для ручного изменения параметров также доступна кнопка <code>🧾 Редактировать через JSON</code>.</p>
+<p>Отправьте <code>/user</code> и нажмите <code>⚙️ Настройки</code> в своей карточке. Выберите параметр и следуйте подсказке бота.</p>
+<p>В версии 0.14 переключайтесь между группами кнопками под параметрами. Галочка обозначает открытую группу.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-groups-guide.png" data-title="Настройки аккаунта, вкладка «Уведомления» в версии 0.14" data-desc-position="bottom"><img alt="Настройки аккаунта, вкладка «Уведомления» в версии 0.14" src="../img/settings-groups-guide.png"></a></p>
+<details class="note">
+<summary>Меню настроек в версии 0.13</summary>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-buttons.png" data-title="Настройки аккаунта в версии 0.13" data-desc-position="bottom"><img alt="Настройки аккаунта в версии 0.13" src="../img/settings-buttons.png"></a></p>
+</details>
+<table>
+<thead>
+<tr>
+<th>Группа</th>
+<th>Параметры</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Основные</td>
+<td>Эфемерные сообщения и статьи в тех разделах, где бот их поддерживает</td>
+</tr>
+<tr>
+<td>Уведомления</td>
+<td>Общий переключатель, тип уведомлений и отдельные настройки для очков активности, выдачи и изъятия предметов, а также изменений в организации. Дополнительные параметры появляются после включения уведомлений</td>
+</tr>
+<tr>
+<td>Внешний вид</td>
+<td>Отображаемое имя, эмодзи и ID кастомного эмодзи</td>
+</tr>
+</tbody>
+</table>
+<p>Нажмите <code>🔩 Сбросить группу</code>, чтобы восстановить значения текущей группы. В меню редактирования отдельного поля может быть доступна кнопка <code>🔩 Сбросить параметр</code>. Кнопка <code>🔩 Сбросить по умолчанию</code> сбрасывает настройки аккаунта целиком.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-reset-parameter.png" data-title="Сброс отдельного параметра на примере эмодзи аккаунта" data-desc-position="bottom"><img alt="Сброс отдельного параметра на примере эмодзи аккаунта" src="../img/settings-reset-parameter.png"></a></p>
+<p>Нажмите <code>🧾 Редактировать через JSON</code>, чтобы открыть текущие настройки. Чтобы отправить новые значения, нажмите <code>✏️ Изменить через JSON</code>.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-json.png" data-title="Текущие настройки аккаунта в JSON" data-desc-position="bottom"><img alt="Текущие настройки аккаунта в JSON" src="../img/settings-json.png"></a></p>
 <h2 id="users">👥 Просмотреть список пользователей</h2>
 <p>Команда <code>/users</code> открывает список пользователей. В списке можно переходить между страницами и искать пользователя по внутреннему ID, Telegram ID, username или имени.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/users.png" data-title="Список пользователей" data-desc-position="bottom"><img alt="Список пользователей" src="../img/users.png"></a></p>
@@ -1461,8 +1483,9 @@
 <p>Если нажать на одного из потусторонних, получим его карточку:</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../beyonder/img/beyonder_info.png" data-title="Карточка потустороннего" data-desc-position="bottom"><img alt="Карточка потустороннего" src="../../beyonder/img/beyonder_info.png"></a></p>
 <h2 id="help">📚 Получить справку</h2>
-<p>Чтобы получить краткую справку используйте команду <code>/help</code>:</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/help.png" data-title="Команды бота" data-desc-position="bottom"><img alt="Команды бота" src="../img/help.png"></a></p>
+<p>Отправьте <code>/help</code>, чтобы открыть меню справки. Кнопка <code>🕹️ Список команд</code> показывает команды, а <code>⚗️ Система потусторонних</code> открывает таблицу со сроками переваривания зелий и количеством очков активности для полного изучения метода действия. В меню также есть ссылки на руководство, новостной канал и правила бота.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/help-menu.png" data-title="Меню справки" data-desc-position="bottom"><img alt="Меню справки" src="../img/help-menu.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/beyonder-system.png" data-title="Сроки переваривания зелий и стоимость изучения метода действия" data-desc-position="bottom"><img alt="Сроки переваривания зелий и стоимость изучения метода действия" src="../img/beyonder-system.png"></a></p>
 <h2 id="emodzi">😀 Получить ID кастомного эмодзи</h2>
 <p>Чтобы получить ID кастомного эмодзи используйте команду <code>/emodzi</code> или <code>/emoji</code>, отправив в сообщении нужный эмодзи:</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/emodzi.png" data-title="ID кастомного эмодзи" data-desc-position="bottom"><img alt="ID кастомного эмодзи" src="../img/emodzi.png"></a></p>

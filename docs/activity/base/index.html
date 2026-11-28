@@ -1138,6 +1138,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#reset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Сброс лимита вручную
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1351,8 +1362,8 @@
 <li>Начисление включается только в достаточно активных группах - для подсчета очков в чате должно быть не менее 50 участников.</li>
 <li>Не все сообщения учитываются</li>
 </ul>
-<p>После начисления бот отправляет краткое уведомление о количестве полученных очков активности.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/notify.png" data-title="Уведолемление" data-desc-position="bottom"><img alt="Уведолемление" src="../img/notify.png"></a></p>
+<p>Уведомления о начислении зависят от <a href="../../another/base/#settings">настроек аккаунта</a>. Очки начисляются и при выключенных уведомлениях.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/notify.png" data-title="Уведомление" data-desc-position="bottom"><img alt="Уведомление" src="../img/notify.png"></a></p>
 <h2 id="_2">📊 Просмотр лимитов</h2>
 <p>Откройте предмет очков активности в каталоге <code>/items</code> или в инвентаре <code>/inventory</code>.
 В карточке предмета нажмите <code>⚡ Лимиты активности</code>.</p>
@@ -1361,9 +1372,11 @@
 <li>сколько очков активности получено недавно;</li>
 <li>общий лимит получения;</li>
 <li>сколько очков дает одно подходящее сообщение;</li>
-<li>что лимиты сбрасываются каждый день в 12 часов по лондону.</li>
+<li>лимит сбрасывается каждый день в 00:00 UTC (03:00 по Москве).</li>
 </ul>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/limits.png" data-title="Лимиты" data-desc-position="bottom"><img alt="Лимиты" src="../img/limits.png"></a></p>
+<h2 id="reset">Сброс лимита вручную</h2>
+<p>Администратор бота может сбросить лимит отдельного пользователя командой <code>/activity_reset</code>. Владелец бота может сбросить лимиты всех пользователей командой <code>/activity_reset_global</code>.</p>
 
 
 
