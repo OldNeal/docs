@@ -24,6 +24,7 @@ nav:
     - ❔ Викторина: question/base.md
     - 🔰 Другое: another/base.md
     - 🎒 Предметы: items/base.md
+    - 🎟 Промокоды: promocode/base.md
     - ⚡ Активность: activity/base.md
   - 📟 Команды: cmd/base.md
   - ⚖️ Документы:
@@ -42,9 +43,7 @@ theme:
     
     # === НАВИГАЦИЯ ===
     - navigation.tabs         # Вкладки на верхней панели
-    - navigation.sections     # Секции в боковой навигации
     - navigation.tracking     # Отслеживание позиции
-    - navigation.expand       # Раскрытая навигация
     - navigation.top          # Кнопка "Наверх"
     - navigation.instant
     

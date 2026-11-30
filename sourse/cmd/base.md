@@ -19,7 +19,9 @@
 
  - `/items` - [📦 Просмотреть каталог предметов](../items/base.md#catalog)
 
+ - `/transfer [Telegram_ID [ID_предмета [количество]]]` — [🎁 Передать предмет другому игроку](../items/base.md#transfer)
 
+ - `/promo [код]`, `/promocode [код]` — [🎟 Активировать промокод в личном чате](../promocode/base.md#activate)
 
  - `/organ` - [🏛️ Меню организаций](../organ/main.md#info)
  
