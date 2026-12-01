@@ -56,16 +56,20 @@
 
  - `/question random` — [Начать случайный вопрос](../question/base.md#random)
 
- - `/pending_questions` — [Показать модератору список необработанных заявок](../question/base.md#moderation)
-
  - `/activity_reset`, `/activity_reset_global` — [Сбросить лимиты очков активности](../activity/base.md#reset)
 
 
- - `/user` - [👤 Получить карточку пользователя](../another/base.md#user)
+ - `/user` - [👤 Получить карточку пользователя](../account/base.md#user)
+
+ - `/settings` — [Открыть настройки аккаунта в личном чате](../account/base.md#settings)
+
+ - `/chat` — [💬 Открыть карточку текущего чата](../chat/base.md#card)
+
+ - `/duration 2d3h7s` — [Пересчитать длительность в разных единицах](../another/base.md#duration)
  
  - `/users` - [👥 Просмотреть список пользователей](../another/base.md#users)
  
- - `/deleteuser` - [🗑️ Запросить удаление аккаунта](../another/base.md#deleteuser)
+ - `/deleteuser` - [🗑️ Запросить удаление аккаунта](../account/base.md#deleteuser)
  
  - `/stats` - [📊 Получить статистику](../another/base.md#stats)
  

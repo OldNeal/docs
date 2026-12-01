@@ -8,9 +8,14 @@ nav:
   - 🏠 Главная: index.md
   - 🏁 Быстрый старт: start.md
   - 📖 Руководство:
+    - 👤 Аккаунт: account/base.md
     - 🃏 Потусторонние: 
       - 🏠 Основное: beyonder/base.md
       - 📚 Вики: beyonder/wiki.md
+    - ⚡ Активность: activity/base.md
+    - ❔ Викторина: question/base.md
+    - 🎒 Предметы: items/base.md
+    - 🎟 Промокоды: promocode/base.md
     - 🏛️ Организации: 
       - 🏠 Основное: organ/main.md
       - ⛩️ Стать участником: organ/start.md
@@ -21,11 +26,8 @@ nav:
       - ✒️ Для редакторов: newspaper/editors.md
       - 📝 Для авторов: newspaper/author.md
       - 🗞 Для читателей: newspaper/readers.md
-    - ❔ Викторина: question/base.md
+    - 💬 Чаты: chat/base.md
     - 🔰 Другое: another/base.md
-    - 🎒 Предметы: items/base.md
-    - 🎟 Промокоды: promocode/base.md
-    - ⚡ Активность: activity/base.md
   - 📟 Команды: cmd/base.md
   - ⚖️ Документы:
     - 🔒 Политика конфиденциальности: documents/privacy.md
