@@ -17,6 +17,7 @@ nav:
       - 🎒 Предметы: items/base.md
       - 🔰 Другое: another/base.md
   - 📟 Команды: cmd/base.md
+  - 🎉 Новая версия: version.md
 
 extra:
   platform: Discord
