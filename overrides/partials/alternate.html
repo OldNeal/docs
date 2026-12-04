@@ -1,0 +1,34 @@
+{# Paths are relative to the root of each platform's build. #}
+{%- set shared_paths = [
+  "start/", "cmd/base/", "account/base/", "beyonder/base/",
+  "beyonder/wiki/", "items/base/", "another/base/"
+] -%}
+{%- set platform = config.extra.platform -%}
+{%- set path = page.url if page else "" -%}
+{%- set target_root = "discord/" if platform == "Telegram" else "../" -%}
+{%- set target = target_root ~ (path if path in shared_paths else "") %}
+{%- macro platform_label(name) %}
+  <span class="platform-select__icon platform-select__icon--{{ name | lower }}" aria-hidden="true">
+    {% include ".icons/fontawesome/brands/" ~ (name | lower) ~ ".svg" %}
+  </span>
+  <span>{{ name }}</span>
+{%- endmacro %}
+<details class="platform-select">
+  <summary class="platform-select__trigger" aria-label="Выбрать платформу. Текущая платформа — {{ platform }}">
+    {{ platform_label(platform) }}
+    <span class="platform-select__chevron" aria-hidden="true">
+      {% include ".icons/material/chevron-down.svg" %}
+    </span>
+  </summary>
+  <ul>
+    {%- for option in ["Telegram", "Discord"] %}
+      <li>
+        {%- if option == platform %}
+          <span class="platform-select__option" aria-current="true">{{ platform_label(option) }}</span>
+        {%- else %}
+          <a class="platform-select__option" href="{{ base_url.rstrip('/') }}/{{ target }}" target="_self">{{ platform_label(option) }}</a>
+        {%- endif %}
+      </li>
+    {%- endfor %}
+  </ul>
+</details>

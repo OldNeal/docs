@@ -1,8 +1,16 @@
 site_name: OldNeal Bot Wiki
 
-docs_dir: sourse
+docs_dir: sourse/telegram
 site_dir: docs
 site_url: https://oldneal.github.io/docs/
+
+hooks:
+  - build_discord.py
+
+watch:
+  - sourse/discord
+  - mkdocs.discord.yml
+  - overrides
 
 nav:
   - 🏠 Главная: index.md
@@ -37,6 +45,7 @@ nav:
 theme:
   name: material
   language: ru
+  custom_dir: overrides
   features:
     # === ФУНКЦИИ ПОИСКА ===
     - search.suggest          # Предложения при вводе
@@ -72,6 +81,11 @@ theme:
         name: Светлый режим
 
 extra: 
+  # Both platform builds use the same Material settings on this origin.
+  scope: /docs/
+  platform: Telegram
+  # Enable the shared header partial without generating language alternates.
+  alternate: true
   copyright: "© Телеграм бот по Повелителю тайн."
   generator: false
   social:
@@ -100,6 +114,8 @@ plugins:
       cache_dir: ".cache/includes"
 
 markdown_extensions:
+  - toc:
+      permalink: true
   - attr_list  
   - pymdownx.highlight:
       anchor_linenums: true

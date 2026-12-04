@@ -1,0 +1,23 @@
+INHERIT: mkdocs.yml
+
+site_name: OldNeal Bot Wiki — Discord
+site_url: https://oldneal.github.io/docs/discord/
+docs_dir: sourse/discord
+site_dir: docs/discord
+hooks: []
+
+nav:
+  - 🏠 Главная: index.md
+  - 🏁 Быстрый старт: start.md
+  - 📖 Руководство:
+      - 👤 Аккаунт: account/base.md
+      - 🃏 Потусторонние:
+          - 🏠 Основное: beyonder/base.md
+          - 📚 Вики: beyonder/wiki.md
+      - 🎒 Предметы: items/base.md
+      - 🔰 Другое: another/base.md
+  - 📟 Команды: cmd/base.md
+
+extra:
+  platform: Discord
+  copyright: "© Discord-бот по Повелителю тайн."
