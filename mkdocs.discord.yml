@@ -1,6 +1,6 @@
 INHERIT: mkdocs.yml
 
-site_name: OldNeal Bot Wiki — Discord
+site_name: Старый Нил — Discord
 site_url: https://oldneal.github.io/docs/discord/
 docs_dir: sourse/discord
 site_dir: docs/discord
@@ -17,6 +17,9 @@ nav:
       - 🎒 Предметы: items/base.md
       - 🔰 Другое: another/base.md
   - 📟 Команды: cmd/base.md
+  - ⚖️ Документы:
+    - 🔒 Политика конфиденциальности: documents/privacy.md
+    - 📄 Пользовательское соглашение: documents/terms.md
   - 🎉 Новая версия: version.md
 
 extra:
