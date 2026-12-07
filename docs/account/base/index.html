@@ -1538,7 +1538,7 @@
 <h2 id="settings">⚙️ Настройки аккаунта<a class="headerlink" href="#settings" title="Permanent link">¶</a></h2>
 <p>В личном чате с ботом отправьте <code>/settings</code> или откройте свою карточку командой <code>/user</code> и нажмите <code>⚙️ Настройки</code>. Выберите параметр и следуйте подсказке бота.</p>
 <p>Переключайтесь между группами кнопками под параметрами. Галочка обозначает открытую группу. Описания полей и допустимых значений есть в <a href="../../another/base/#settings-help">справке по параметрам</a>.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-notifications-0.15.png" data-title="Вкладка «Уведомления» с переключателем уведомлений о передаче предметов" data-desc-position="bottom"><img alt="Вкладка «Уведомления» с переключателем уведомлений о передаче предметов" src="../img/settings-notifications-0.15.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-general.png" data-title="Вкладка «Основные» с настройками привязки и сообщений" data-desc-position="bottom"><img alt="Вкладка «Основные» с настройками привязки и сообщений" src="../img/settings-general.png"></a></p>
 <details class="note">
 <summary>Меню настроек в версии 0.13</summary>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-buttons.png" data-title="Настройки аккаунта в версии 0.13" data-desc-position="bottom"><img alt="Настройки аккаунта в версии 0.13" src="../img/settings-buttons.png"></a></p>
@@ -1553,18 +1553,58 @@
 <tbody>
 <tr>
 <td>Основные</td>
-<td>Эфемерные сообщения и статьи в тех разделах, где бот их поддерживает</td>
+<td>Запрет кодов привязки аккаунта, общий переключатель новых возможностей Telegram, эфемерные сообщения и статьи в Telegram, эфемерные сообщения в Discord</td>
 </tr>
 <tr>
 <td>Уведомления</td>
-<td>Общий переключатель, тип уведомлений и отдельные настройки для очков активности, выдачи, изъятия и <a href="../../items/base/#transfer">передачи предметов</a>, а также изменений в организации. Дополнительные параметры появляются после включения уведомлений</td>
+<td>Общий переключатель, платформа доставки и отдельные переключатели для исчерпания дневных лимитов, начисления очков активности, выдачи, изъятия и <a href="../../items/base/#transfer">передачи предметов</a>, а также событий организации</td>
 </tr>
 <tr>
 <td>Внешний вид</td>
-<td>Отображаемое имя, эмодзи и ID кастомного эмодзи</td>
+<td>Отображаемое имя, источник имени, эмодзи и ID кастомного эмодзи</td>
 </tr>
 </tbody>
 </table>
+<table>
+<thead>
+<tr>
+<th>Параметр</th>
+<th>Как работает</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Запретить коды привязки аккаунта (<code>block_account_link_codes</code>)</td>
+<td>Запрещает отправлять вам коды для привязки Telegram или Discord к другому аккаунту OldNeal. По умолчанию запрет выключен.</td>
+</tr>
+<tr>
+<td>Новые возможности в Телеграме (<code>use_telegram_features</code>)</td>
+<td>Общий переключатель для эфемерных сообщений и статей. При включении можно управлять ими отдельно через <code>use_ephemeral_message</code> и <code>use_rich_message</code>.</td>
+</tr>
+<tr>
+<td>Эфемерные сообщения в Discord (<code>use_discord_ephemeral_message</code>)</td>
+<td>Управляет видимостью поддерживаемых ответов бота в Discord.</td>
+</tr>
+<tr>
+<td>Платформа уведомлений (<code>notify_platform</code>)</td>
+<td>Доступна при включённых уведомлениях. Варианты для JSON: <code>auto</code> — все подключённые платформы (по умолчанию), <code>telegram</code> — Telegram, <code>discord</code> — Discord, <code>both</code> — Telegram и Discord.</td>
+</tr>
+<tr>
+<td>Уведомления о начислении очков активности (<code>notify_activity_points</code>)</td>
+<td>Включает отдельные уведомления о получении очков. По умолчанию выключено.</td>
+</tr>
+<tr>
+<td>Лимиты закончились (<code>notify_limits</code>)</td>
+<td>Сообщает, когда исчерпан дневной лимит очков активности за сообщения или лимит вопросов викторины. По умолчанию включено. Поле доступно при включённых уведомлениях.</td>
+</tr>
+<tr>
+<td>Источник имени (<code>name_source</code>)</td>
+<td>Выбирает, откуда брать имя, если поле «Имя» пустое. В JSON укажите <code>telegram</code> (по умолчанию) или <code>discord</code>.</td>
+</tr>
+</tbody>
+</table>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-notifications.png" data-title="Вкладка «Уведомления» с настройкой дневных лимитов и платформой доставки" data-desc-position="bottom"><img alt="Вкладка «Уведомления» с настройкой дневных лимитов и платформой доставки" src="../img/settings-notifications.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-appearance.png" data-title="Вкладка «Внешний вид» с полем «Источник имени»" data-desc-position="bottom"><img alt="Вкладка «Внешний вид» с полем «Источник имени»" src="../img/settings-appearance.png"></a></p>
 <p>Нажмите <code>🔩 Сбросить группу параметров</code>, чтобы восстановить значения текущей группы. В меню редактирования отдельного поля может быть доступна кнопка <code>🔩 Сбросить параметр</code>. Кнопка <code>🔩 Сбросить по умолчанию</code> сбрасывает настройки аккаунта целиком.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-reset-parameter.png" data-title="Сброс отдельного параметра на примере эмодзи аккаунта" data-desc-position="bottom"><img alt="Сброс отдельного параметра на примере эмодзи аккаунта" src="../img/settings-reset-parameter.png"></a></p>
 <p>Нажмите <code>🧾 Редактировать через JSON</code>, чтобы открыть текущие настройки. Чтобы отправить новые значения, нажмите <code>✏️ Изменить через JSON</code>.</p>

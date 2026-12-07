@@ -637,6 +637,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#delete-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🗑️ Удалить аккаунт OldNeal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#settings" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -826,6 +837,34 @@
           </ul>
         </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../activity/base/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ⚡ Активность
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1137,17 +1176,30 @@
 <h3 id="unlink-telegram">🔓 Отвязать Telegram<a class="headerlink" href="#unlink-telegram" title="Permanent link">¶</a></h3>
 <p>Откройте свой аккаунт, переключитесь на вкладку <code>Telegram</code> и нажмите <code>Отвязать Telegram</code>. Проверьте данные на экране подтверждения и нажмите <code>Отвязать</code>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/unlink-telegram.png" data-title="Подтверждение отвязки Telegram от аккаунта OldNeal" data-desc-position="bottom"><img alt="Подтверждение отвязки Telegram от аккаунта OldNeal" src="../img/unlink-telegram.png"></a></p>
+<h2 id="delete-account">🗑️ Удалить аккаунт OldNeal<a class="headerlink" href="#delete-account" title="Permanent link">¶</a></h2>
+<ol>
+<li>Введите <code>/user</code> без параметров, чтобы открыть свой аккаунт.</li>
+<li>Нажмите <code>Удалить аккаунт</code> и прочитайте предупреждение.</li>
+<li>Нажмите <code>Да, удалить</code> для подтверждения или <code>Отмена</code>, чтобы вернуться в карточку.</li>
+</ol>
+<p>Данные аккаунта и игровой прогресс удаляются без возможности восстановления. Если к аккаунту привязан Telegram, он тоже потеряет доступ к этим данным. При следующем обращении бот создаст новый аккаунт.</p>
 <h2 id="settings">⚙️ Настройки аккаунта<a class="headerlink" href="#settings" title="Permanent link">¶</a></h2>
 <p>Откройте настройки командой <code>/settings</code> или кнопкой <code>Настройки</code> в карточке своего аккаунта. Выберите группу, измените нужные параметры и нажмите <code>Отправить</code>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-menu.png" data-title="Меню настроек аккаунта с выбором группы" data-desc-position="bottom"><img alt="Меню настроек аккаунта с выбором группы" src="../img/settings-menu.png"></a></p>
 <h3 id="settings-general">⚙️ Основные<a class="headerlink" href="#settings-general" title="Permanent link">¶</a></h3>
-<p>Здесь можно запретить получение кодов привязки и настроить режимы сообщений в Telegram и Discord.</p>
+<ul>
+<li><code>Запретить коды привязки аккаунта</code> (<code>block_account_link_codes</code>) блокирует получение кодов для привязки к другому аккаунту OldNeal. По умолчанию запрет выключен.</li>
+<li><code>Новые возможности в Телеграме</code> (<code>use_telegram_features</code>) включает поддержку эфемерных сообщений и статей. При включении их можно настроить отдельно через <code>use_ephemeral_message</code> и <code>use_rich_message</code>.</li>
+<li><code>Эфемерные сообщения в Discord</code> (<code>use_discord_ephemeral_message</code>) управляет видимостью поддерживаемых ответов бота в Discord.</li>
+</ul>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-general.png" data-title="Форма основных настроек аккаунта" data-desc-position="bottom"><img alt="Форма основных настроек аккаунта" src="../img/settings-general.png"></a></p>
 <h3 id="settings-notifications">🔔 Уведомления<a class="headerlink" href="#settings-notifications" title="Permanent link">¶</a></h3>
-<p>Отметьте нужные события и выберите платформу, на которой хотите получать уведомления.</p>
+<p>Включите <code>Получать уведомления</code> (<code>get_notify</code>), затем отметьте нужные события. Можно отдельно настроить уведомления о начислении очков активности, получении и изъятии предметов, передачах от других игроков и событиях организации.</p>
+<p><code>Лимиты закончились</code> (<code>notify_limits</code>) сообщает, когда исчерпан дневной лимит очков активности за сообщения или лимит вопросов викторины. По умолчанию этот переключатель включён. Уведомления о самом начислении очков (<code>notify_activity_points</code>) по умолчанию выключены.</p>
+<p>В поле <code>Платформа уведомлений</code> (<code>notify_platform</code>) можно выбрать все подключённые платформы, только Telegram, только Discord или Telegram и Discord. Для импорта из JSON используйте соответственно <code>auto</code>, <code>telegram</code>, <code>discord</code> или <code>both</code>. По умолчанию используется <code>auto</code>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-notifications.png" data-title="Форма настройки событий и платформы уведомлений" data-desc-position="bottom"><img alt="Форма настройки событий и платформы уведомлений" src="../img/settings-notifications.png"></a></p>
 <h3 id="settings-appearance">🎨 Внешний вид<a class="headerlink" href="#settings-appearance" title="Permanent link">¶</a></h3>
-<p>Задайте имя, выберите его источник и укажите эмодзи или ID кастомного эмодзи.</p>
+<p>Задайте отображаемое имя, эмодзи или ID кастомного эмодзи. Если поле имени пустое, бот берёт его из платформы, выбранной в поле <code>Источник имени</code> (<code>name_source</code>). Для импорта из JSON укажите <code>telegram</code> или <code>discord</code>. По умолчанию используется <code>telegram</code>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-appearance.png" data-title="Форма настройки имени и эмодзи" data-desc-position="bottom"><img alt="Форма настройки имени и эмодзи" src="../img/settings-appearance.png"></a></p>
 <h3 id="settings-reset">🔄 Сброс настроек<a class="headerlink" href="#settings-reset" title="Permanent link">¶</a></h3>
 <p>Нажмите <code>Сбросить настройки</code>. В форме выберите отдельные параметры, целую группу или все настройки аккаунта, затем нажмите <code>Отправить</code>.</p>

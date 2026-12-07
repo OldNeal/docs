@@ -17,6 +17,8 @@
 
  - `/inventory` - [🎒 Просмотреть инвентарь](../items/base.md#inventory)
 
+ - `/use` — [📦 Использовать предмет из инвентаря](../items/base.md#use)
+
  - `/items` - [📦 Просмотреть каталог предметов](../items/base.md#catalog)
 
  - `/transfer [Telegram_ID [ID_предмета [количество]]]` — [🎁 Передать предмет другому игроку](../items/base.md#transfer)

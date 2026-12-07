@@ -14,6 +14,7 @@ nav:
       - 🃏 Потусторонние:
           - 🏠 Основное: beyonder/base.md
           - 📚 Вики: beyonder/wiki.md
+      - ⚡ Активность: activity/base.md
       - 🎒 Предметы: items/base.md
       - 🔰 Другое: another/base.md
   - 📟 Команды: cmd/base.md

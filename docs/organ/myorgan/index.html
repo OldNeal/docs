@@ -1114,6 +1114,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#setting_view_full_chronicle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📜 Просматривать всю летопись
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#setting_paremetr_redact_rank" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1810,7 +1821,7 @@
 <p>❗Вместо <code>bool</code> поставьте значение <code>true</code> (включить) или <code>false</code> (выключить).</p>
 </blockquote>
 <h5 id="setting_paremetr_closen">🚪 Закрытый Вход<a class="headerlink" href="#setting_paremetr_closen" title="Permanent link">¶</a></h5>
-<p>Этот параметр влияет на возможность присоединяться к вашей организации. Если <code>true</code> то больше никто не сможет войти в организацию. По умолчанию <code>false</code>.</p>
+<p>Параметр <code>closen</code> отключает прямое вступление. При значении <code>true</code> вступить можно по приглашению или после одобрения заявки, если соответствующий способ включён. По умолчанию <code>false</code>.</p>
 <p>Чтобы изменить вход используйте этот шаблон:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="p">{</span><span class="nt">"closen"</span><span class="p">:</span><span class="err">bool</span><span class="p">}</span>
 </span></code></pre></div>
@@ -1830,6 +1841,9 @@
 <blockquote>
 <p>❗Если вы указали 2 ранг, например для изменения ранга, то все участники с этим рангом или выше смогут повышать или понижать.</p>
 </blockquote>
+<h5 id="setting_view_full_chronicle">📜 Просматривать всю летопись<a class="headerlink" href="#setting_view_full_chronicle" title="Permanent link">¶</a></h5>
+<p>Параметр <code>view_full_chronicle</code> задаёт наибольший номер ранга, которому доступны все записи <a href="../main/#chronicle">летописи организации</a>, включая закрытые. Значение от 0 до 9. По умолчанию <code>0</code>, то есть доступ есть только у главы.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/settings-permissions.png" data-title="Вкладка «Права» с настройкой доступа ко всей летописи" data-desc-position="bottom"><img alt="Вкладка «Права» с настройкой доступа ко всей летописи" src="../img/settings-permissions.png"></a></p>
 <h5 id="setting_paremetr_redact_rank">🎎 Изменение ранга<a class="headerlink" href="#setting_paremetr_redact_rank" title="Permanent link">¶</a></h5>
 <p>Дает возможность изменять ранги участников, у которых ранг ниже вашего. По умолчанию только глава может редактировать ранг.</p>
 <p>Чтобы изменить уровень доступа к изменению ранга используйте этот шаблон:</p>

@@ -754,6 +754,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="🎲 Ответить на случайный вопрос">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#random-filters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚙️ Фильтры случайного вопроса
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1523,12 +1540,18 @@
 <p>Откройте раздел кнопкой <code>📯 Викторина</code> в главном меню или командой <code>/question</code>. Раздел работает в личном чате с ботом.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/menu.png" data-title="Меню вопросов" data-desc-position="bottom"><img alt="Меню вопросов" src="../img/menu.png"></a></p>
 <h2 id="random">🎲 Ответить на случайный вопрос<a class="headerlink" href="#random" title="Permanent link">¶</a></h2>
-<p>Нажмите <code>🎲 Ответить на случайный вопрос</code> или отправьте <code>/question random</code>. В версии 0.14 бот сначала предложит выбрать сложность от 1 до 10. Затем он покажет вопрос и четыре варианта ответа. Выберите вариант, чтобы узнать, верно ли вы ответили.</p>
+<p>В личном чате нажмите <code>🎲 Ответить на случайный вопрос</code> или отправьте <code>/question random</code>. Откроются фильтры. Нажмите <code>🎲 Получить вопрос</code>, чтобы начать с текущими настройками, или сначала измените их. Когда бот покажет вопрос, выберите вариант ответа.</p>
 <p>Отвечайте вручную. Запрещено автоматически выбирать или отправлять ответы. <a href="../../documents/terms/">Пользовательское соглашение</a>.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/difficulty-guide.png" data-title="Выбор сложности вопроса от 1 до 10" data-desc-position="bottom"><img alt="Выбор сложности вопроса от 1 до 10" src="../img/difficulty-guide.png"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/random-0.14.png" data-title="Случайный вопрос со сложностью и тегами в версии 0.14" data-desc-position="bottom"><img alt="Случайный вопрос со сложностью и тегами в версии 0.14" src="../img/random-0.14.png"></a></p>
-<p>После ответа можно перейти к следующему вопросу или вернуться в меню.</p>
+<p>После ответа можно перейти к следующему вопросу, изменить фильтры или вернуться в меню.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/correct-answer.png" data-title="Бот начислил очки активности за правильный ответ" data-desc-position="bottom"><img alt="Бот начислил очки активности за правильный ответ" src="../img/correct-answer.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/incorrect-answer-filters.png" data-title="Кнопка «Фильтры» после неправильного ответа" data-desc-position="bottom"><img alt="Кнопка «Фильтры» после неправильного ответа" src="../img/incorrect-answer-filters.png"></a></p>
+<h3 id="random-filters">⚙️ Фильтры случайного вопроса<a class="headerlink" href="#random-filters" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/random-filters.png" data-title="Меню фильтров после команды /question random" data-desc-position="bottom"><img alt="Меню фильтров после команды /question random" src="../img/random-filters.png"></a></p>
+<ul>
+<li><code>⚖️ Сложность</code> принимает число от 1 до 10 или диапазон, например <code>3-7</code>.</li>
+<li><code>➕ Включить</code> и <code>➖ Исключить</code> ищут фрагменты в тексте вопроса, описании и тегах. Вводите по одному фрагменту на строку. Вопрос должен содержать все включённые фрагменты. Совпадение с любым исключённым фрагментом убирает вопрос из выборки.</li>
+</ul>
+<p>Отправьте <code>-</code> при редактировании поля, чтобы вернуть его значение по умолчанию. Кнопка <code>🔄 Сбросить фильтры</code> сбрасывает все поля.</p>
 <h2 id="timer">⏱ Таймер ответа<a class="headerlink" href="#timer" title="Permanent link">¶</a></h2>
 <p>На случайный вопрос даётся 1 минута с момента его появления.
 Вопрос можно закрыть кнопкой <code>↩️ Отказаться отвечать</code>, однако это засчитывается как неправильный ответ.</p>
