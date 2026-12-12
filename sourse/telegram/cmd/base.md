@@ -98,3 +98,6 @@
  - `/mystatepop {ключ}` - Удалить одно сохраненное значение состояния
 
  - `/cancel` - Отменить текущее действие
+
+- `/achievements` — [🏆 Посмотреть достижения](../achievement/base.md#collection)
+- `/shop` — [🛒 Открыть магазин](../shop/base.md#buy)

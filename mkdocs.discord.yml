@@ -16,6 +16,9 @@ nav:
           - 📚 Вики: beyonder/wiki.md
       - ⚡ Активность: activity/base.md
       - 🎒 Предметы: items/base.md
+      - 🏆 Достижения: achievement/base.md
+      - 🛒 Магазин: shop/base.md
+      - 🎟 Промокоды: promocode/base.md
       - 🔰 Другое: another/base.md
   - 📟 Команды: cmd/base.md
   - ⚖️ Документы:

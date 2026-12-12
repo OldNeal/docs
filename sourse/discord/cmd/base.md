@@ -7,8 +7,13 @@
 - `/time info` — [⌛ Узнать дату продвижения](../beyonder/base.md#upseq)
 - `/kill` — [☠️ Потерять контроль](../beyonder/base.md#kill)
 
+- `/achievements` — [🏆 Посмотреть достижения](../achievement/base.md#collection)
+- `/shop` — [🛒 Открыть магазин](../shop/base.md#buy)
+- `/promo` — [🎟 Активировать промокод](../promocode/base.md#activate)
+
 - `/inventory` — [🎒 Просмотреть свой инвентарь](../items/base.md#inventory)
 - `/items` — [📦 Просмотреть каталог предметов](../items/base.md#catalog)
+- `/use` — [📦 Использовать предмет](../items/base.md#use)
 - `/transfer` — [🎁 Передать предмет другому игроку](../items/base.md#transfer)
 
 - `/path list` — [📜 Просмотреть список путей](../beyonder/wiki.md#path)
@@ -20,6 +25,7 @@
 - `/link` — [🔗 Привязать Telegram](../account/base.md#link-telegram)
 - `/settings` — [⚙️ Открыть настройки аккаунта](../account/base.md#settings)
 - `/ids` — [🔢 Узнать Discord ID пользователя и сервера](../another/base.md#ids)
+- `/stats` — [📊 Посмотреть общую статистику или найти путь](../another/base.md#stats)
 - `/users` — [👥 Просмотреть список пользователей](../another/base.md#users)
 - `/help` — [📚 Получить справку](../another/base.md#help)
 
