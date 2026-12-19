@@ -101,3 +101,8 @@
 
 - `/achievements` — [🏆 Посмотреть достижения](../achievement/base.md#collection)
 - `/shop` — [🛒 Открыть магазин](../shop/base.md#buy)
+
+- `/ai [вопрос]` — [🤖 Задать вопрос ИИ и проверить лимит](../another/base.md#ai)
+- `/exit` — [🚪 Выйти из организации](../organ/start.md#exit)
+- `/my_pending_questions` — Просмотреть свои вопросы на модерации в личном чате
+- `/promo_list`, `/promocodes` — Просмотреть свои промокоды в личном чате

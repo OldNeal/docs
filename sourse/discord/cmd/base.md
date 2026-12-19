@@ -28,6 +28,7 @@
 - `/stats` — [📊 Посмотреть общую статистику или найти путь](../another/base.md#stats)
 - `/users` — [👥 Просмотреть список пользователей](../another/base.md#users)
 - `/help` — [📚 Получить справку](../another/base.md#help)
+- `/ping` — [⏱️ Проверить задержку Discord и Core](../another/base.md#ping)
 
 ## Текстовые команды
 
@@ -37,3 +38,5 @@
 - `!menu` — [🧭 Открыть главное меню](../another/base.md#menu)
 - `!upseq` — [🔝 Подготовить продвижение по текущему пути](../beyonder/base.md#upseq)
 - `!hello` — 👋 Получить приветствие от бота
+
+- `!ping` — [⏱️ Проверить задержку Discord и Core](../another/base.md#ping)
