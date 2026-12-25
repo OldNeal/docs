@@ -13,7 +13,7 @@
 
 - `/inventory` — [🎒 Просмотреть свой инвентарь](../items/base.md#inventory)
 - `/items` — [📦 Просмотреть каталог предметов](../items/base.md#catalog)
-- `/use` — [📦 Использовать предмет](../items/base.md#use)
+- `/use` — [⚡ Выполнить действие, применить способность или предмет](../items/base.md#use)
 - `/transfer` — [🎁 Передать предмет другому игроку](../items/base.md#transfer)
 
 - `/path list` — [📜 Просмотреть список путей](../beyonder/wiki.md#path)
