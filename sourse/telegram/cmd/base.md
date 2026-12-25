@@ -17,6 +17,8 @@
 
  - `/inventory` - [🎒 Просмотреть инвентарь](../items/base.md#inventory)
 
+ - `/buffs` — [✨ Посмотреть активные эффекты](../another/base.md#buffs)
+
  - `/use` — [⚡ Выполнить действие, применить способность или предмет](../items/base.md#use)
 
  - `/items` - [📦 Просмотреть каталог предметов](../items/base.md#catalog)

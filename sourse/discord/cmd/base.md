@@ -12,6 +12,7 @@
 - `/promo` — [🎟 Активировать промокод](../promocode/base.md#activate)
 
 - `/inventory` — [🎒 Просмотреть свой инвентарь](../items/base.md#inventory)
+- `/buffs` — [✨ Посмотреть активные эффекты](../another/base.md#buffs)
 - `/items` — [📦 Просмотреть каталог предметов](../items/base.md#catalog)
 - `/use` — [⚡ Выполнить действие, применить способность или предмет](../items/base.md#use)
 - `/transfer` — [🎁 Передать предмет другому игроку](../items/base.md#transfer)
