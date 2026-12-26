@@ -865,6 +865,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#buffs" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ✨ Активные эффекты
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="✨ Активные эффекты">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#buff-catalog" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        📚 Какие бывают эффекты
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
   <a href="#users" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -941,6 +969,17 @@
     <span class="md-ellipsis">
       
         🔢 Узнать ID пользователя и сервера
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ping" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ⏱️ Проверить соединение
       
     </span>
   </a>
@@ -1151,8 +1190,67 @@
 
 <h2 id="menu">🧭 Открыть Главное меню<a class="headerlink" href="#menu" title="Permanent link">¶</a></h2>
 <p>Введите <code>/menu</code> в канале, где доступен OldNeal. Бот покажет меню с кнопками аккаунта, достижений, пользователей, предметов, магазина, промокода, статистики, справки и вики. Кнопки организаций, газет и викторины пока недоступны.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/menu-example.png" data-title="Пример главного меню Discord-бота OldNeal" data-desc-position="bottom"><img alt="Пример главного меню Discord-бота OldNeal" src="../img/menu-example.png"></a></p>
-<p>На снимке показана прежняя версия меню; состав кнопок в текущей версии отличается.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/menu-current.jpg" data-title="Главное меню OldNeal с доступными разделами и неактивными кнопками нижнего ряда" data-desc-position="bottom"><img alt="Главное меню OldNeal с доступными разделами и неактивными кнопками нижнего ряда" src="../img/menu-current.jpg"></a></p>
+<h2 id="buffs">✨ Активные эффекты<a class="headerlink" href="#buffs" title="Permanent link">¶</a></h2>
+<p>Введите <code>/buffs</code> или откройте свою карточку <code>/info</code> и нажмите <code>✨ Эффекты</code>. В списке показаны активные положительные и отрицательные эффекты. Выберите эффект, чтобы увидеть его описание, условия, источники и, если они заданы, оставшееся время или число применений. Для перехода по длинному списку и деталям используйте кнопки страниц.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/buffs-empty.jpg" data-title="Список эффектов игрока, у которого сейчас нет активных эффектов" data-desc-position="bottom"><img alt="Список эффектов игрока, у которого сейчас нет активных эффектов" src="../img/buffs-empty.jpg"></a></p>
+<h3 id="buff-catalog">📚 Какие бывают эффекты<a class="headerlink" href="#buff-catalog" title="Permanent link">¶</a></h3>
+<p>Эффекты могут увеличивать или уменьшать награду и лимит активности. Их величина, срок и число применений зависят от конкретной выдачи. Эффекты можно получить, например, из предметов или промокодов; системные эффекты связаны с состоянием персонажа. Каталог и доступность могут меняться.</p>
+<table>
+<thead>
+<tr>
+<th>Эффект</th>
+<th>Действие</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>💬 Красноречие</td>
+<td>Увеличивает награду за сообщения.</td>
+</tr>
+<tr>
+<td>🤐 Косноязычие</td>
+<td>Уменьшает награду за сообщения.</td>
+</tr>
+<tr>
+<td>🎙️ Голос сообщества</td>
+<td>Увеличивает награду за голосовую активность.</td>
+</tr>
+<tr>
+<td>🔇 Усталый голос</td>
+<td>Уменьшает награду за голосовую активность.</td>
+</tr>
+<tr>
+<td>📚 Хорошая память</td>
+<td>Увеличивает награду за правильный ответ викторины.</td>
+</tr>
+<tr>
+<td>🌫️ Рассеянность</td>
+<td>Уменьшает награду за правильный ответ викторины.</td>
+</tr>
+<tr>
+<td>🔋 Запас энергии</td>
+<td>Увеличивает общий суточный лимит наград за сообщения и голосовую активность.</td>
+</tr>
+<tr>
+<td>🪫 Истощение</td>
+<td>Уменьшает общий суточный лимит наград за сообщения и голосовую активность.</td>
+</tr>
+<tr>
+<td>📈 Рост безумия</td>
+<td>Системный эффект, ежедневно увеличивающий очки безумия.</td>
+</tr>
+<tr>
+<td>🧘 Успокоение</td>
+<td>Системный эффект, ежедневно уменьшающий очки безумия.</td>
+</tr>
+<tr>
+<td>🌀 Безумие</td>
+<td>Показывает предупреждение или критическое состояние в зависимости от очков и последовательности. При критическом состоянии возможно понижение при очередной проверке, если защита закончилась.</td>
+</tr>
+</tbody>
+</table>
+<p>Для некоторых эффектов срок или количество применений ограничены; при наличии обоих ограничений эффект заканчивается по первому из них. Источники одного эффекта могут сочетаться, а итоговая величина отображается в его описании. Безумие можно уменьшить с помощью <a href="../../beyonder/base/#meditation">медитации</a>.</p>
 <h2 id="users">👥 Просмотреть список пользователей<a class="headerlink" href="#users" title="Permanent link">¶</a></h2>
 <p>Введите <code>/users</code>, чтобы открыть список игроков OldNeal. Выберите аккаунт в списке, чтобы открыть его <a href="../../account/base/#user">карточку</a>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/users.png" data-title="Список пользователей с навигацией по страницам" data-desc-position="bottom"><img alt="Список пользователей с навигацией по страницам" src="../img/users.png"></a></p>
@@ -1160,6 +1258,7 @@
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/users-search.png" data-title="Форма поиска пользователей по ID, имени или username" data-desc-position="bottom"><img alt="Форма поиска пользователей по ID, имени или username" src="../img/users-search.png"></a></p>
 <h2 id="stats">📊 Общая статистика<a class="headerlink" href="#stats" title="Permanent link">¶</a></h2>
 <p>Введите <code>/stats</code> или откройте <code>/menu</code> → <code>📊 Статистика</code>. Бот покажет общие показатели, включая число игроков, путей и заработанных очков активности.</p>
+<p>Нажмите <code>🏆 Рейтинги</code> и выберите категорию из списка. Доступны рейтинги организаций, серий активности, авторов, вопросов и игроков викторины, а также показатели сообщений, ответов, очков активности и достижений. В карточке рейтинга указаны его правила и период, если он задан.</p>
 <p>Нажмите <code>🔍 Поиск пути</code>, введите название и выберите путь в найденном списке, чтобы посмотреть его потусторонних. Название можно указать сразу в поле <code>поиск</code> команды <code>/stats</code>.</p>
 <h2 id="stats-paths">🧪 Получить статистику пути<a class="headerlink" href="#stats-paths" title="Permanent link">¶</a></h2>
 <p>Откройте карточку пути и нажмите <code>📊 Статистика</code>. <a href="../../beyonder/wiki/#stats-paths">Подробнее о статистике пути</a>.</p>
@@ -1176,6 +1275,8 @@
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/help-settings.png" data-title="Основные параметры личных настроек в справке" data-desc-position="bottom"><img alt="Основные параметры личных настроек в справке" src="../img/help-settings.png"></a></p>
 <h2 id="ids">🔢 Узнать ID пользователя и сервера<a class="headerlink" href="#ids" title="Permanent link">¶</a></h2>
 <p>Введите <code>/ids</code> на сервере. Бот покажет ваш Discord ID и ID сервера.</p>
+<h2 id="ping">⏱️ Проверить соединение<a class="headerlink" href="#ping" title="Permanent link">¶</a></h2>
+<p>Введите <code>/ping</code> или отправьте <code>!ping</code> обычным сообщением, чтобы проверить задержку Discord и доступность Core. Команда работает и при недоступности Core.</p>
 
 
 

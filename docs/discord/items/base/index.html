@@ -756,19 +756,41 @@
   <a href="#use" class="md-nav__link">
     <span class="md-ellipsis">
       
+        ⚡ Действия и способности
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="⚡ Действия и способности">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+
         📦 Использовать предмет
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="📦 Использовать предмет">
-      <ul class="md-nav__list">
+</li>
         
           <li class="md-nav__item">
   <a href="#new-items" class="md-nav__link">
     <span class="md-ellipsis">
       
         🎟️ Билет викторины и другие предметы
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#item-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        📚 Предметы и их назначение
       
     </span>
   </a>
@@ -1132,8 +1154,11 @@
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/inventory.png" data-title="Инвентарь со списком предметов и их количеством" data-desc-position="bottom"><img alt="Инвентарь со списком предметов и их количеством" src="../img/inventory.png"></a></p>
 <p>Выберите предмет в списке, чтобы посмотреть его карточку. В ней указано количество в наличии. Кнопка <code>Передать</code> открывает <a href="#transfer">форму передачи</a>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/inventory-item.png" data-title="Предмет из инвентаря с количеством в наличии и кнопкой «Передать»" data-desc-position="bottom"><img alt="Предмет из инвентаря с количеством в наличии и кнопкой «Передать»" src="../img/inventory-item.png"></a></p>
-<h2 id="use">📦 Использовать предмет<a class="headerlink" href="#use" title="Permanent link">¶</a></h2>
-<p>Введите <code>/use</code> и выберите предмет с доступным действием. Если действий несколько, выберите нужное. При необходимости бот предложит выбрать значение, ввести его или пропустить необязательный параметр. Для выбора получателя можно указать пользователя Discord или OldNeal ID. Проверьте данные и нажмите <code>Подтвердить</code>; кнопка <code>Отмена</code> возвращает к выбору предмета.</p>
+<h2 id="use">⚡ Действия и способности<a class="headerlink" href="#use" title="Permanent link">¶</a></h2>
+<p>Введите <code>/use</code> и выберите медитацию, изучение метода действия или способность своего персонажа. Если действие недоступно, бот укажет причину.</p>
+<p>Для медитации или изучения метода действия нажмите <code>Ввести очки</code>. Укажите, сколько очков безумия снять или сколько очков активности потратить на изучение. Введите <code>0</code> при изучении, чтобы посмотреть прогресс без расхода очков. Для способности с фиксированной стоимостью нажмите <code>Подтвердить</code>.</p>
+<h3 id="_1">📦 Использовать предмет<a class="headerlink" href="#_1" title="Permanent link">¶</a></h3>
+<p>Нажмите <code>Предметы</code> в меню <code>/use</code> и выберите предмет с доступным действием. Если действий несколько, выберите нужное. При необходимости бот предложит выбрать значение, ввести его или пропустить необязательный параметр. Для выбора получателя можно указать пользователя Discord или OldNeal ID. Проверьте данные и нажмите <code>Подтвердить</code>; кнопка <code>Отмена</code> возвращает к выбору предмета.</p>
 <p>Если действие поддерживает применение нескольких предметов, нажмите <code>Указать количество</code> и заполните форму. Выбранное количество отображается перед подтверждением.</p>
 <p>Если на странице нет подходящих предметов, переключитесь на другую страницу. Также можно открыть предмет в <code>/inventory</code> и нажать кнопку действия в его карточке.</p>
 <h3 id="new-items">🎟️ Билет викторины и другие предметы<a class="headerlink" href="#new-items" title="Permanent link">¶</a></h3>
@@ -1143,11 +1168,69 @@
 <li><strong>Очки достижений</strong> выдаются за достижения и служат оплатой некоторых товаров. <strong>Монеты Хаоса</strong> выдаются дополнительно за достижения высокой редкости.</li>
 </ul>
 <p>Предметы с действиями используются через <code>/use</code> или из карточки в инвентаре. Подробности наград — в <a href="../../achievement/base/#catalog">достижениях</a>, доступные предложения — в <a href="../../shop/base/#buy">магазине</a>.</p>
+<h3 id="item-guide">📚 Предметы и их назначение<a class="headerlink" href="#item-guide" title="Permanent link">¶</a></h3>
+<p>Состав каталога и способы получения могут меняться. Доступность проверяйте в <code>/items</code> и <a href="../../shop/base/">магазине</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Предмет</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>💮 Очки активности</td>
+<td>Используются, в частности, для изучения метода действия и медитации.</td>
+</tr>
+<tr>
+<td>🏅 Очки достижений</td>
+<td>Начисляются за достижения и служат валютой для некоторых товаров.</td>
+</tr>
+<tr>
+<td>💰 Монеты Хаоса</td>
+<td>Дополнительная награда за некоторые редкие достижения; используются для покупки отдельных товаров.</td>
+</tr>
+<tr>
+<td>🍎 Яблоко</td>
+<td>Восстанавливает до 50 очков израсходованного дневного лимита активности за сообщения.</td>
+</tr>
+<tr>
+<td>☕ Кофе</td>
+<td>Восстанавливает до 100 очков израсходованного дневного лимита активности за сообщения.</td>
+</tr>
+<tr>
+<td>🎟️ Билет викторины</td>
+<td>Восстанавливает одну потраченную сегодня попытку ответа.</td>
+</tr>
+<tr>
+<td>✉️ Письмо</td>
+<td>Позволяет отправить текст другому игроку.</td>
+</tr>
+<tr>
+<td>🪞 Кусочек Арродеса</td>
+<td>Добавляет один ответ ИИ на текущий день; лимит обновляется в полночь по Москве.</td>
+</tr>
+<tr>
+<td>🧪 Настой бодрствующего духа</td>
+<td>Даёт эффект «Красноречие»: дополнительное очко активности за сообщение в течение часа.</td>
+</tr>
+<tr>
+<td>🪬 Печать провидца</td>
+<td>Даёт эффект «Хорошая память»: 15 дополнительных очков за следующий правильный ответ.</td>
+</tr>
+<tr>
+<td>🕯️ Свеча вечной ночи</td>
+<td>Следующая медитация снимает на одно очко безумия больше.</td>
+</tr>
+</tbody>
+</table>
+<p>Предметы с эффектами применяются через <code>/use</code> или карточку предмета. Полученный эффект и оставшееся время или число применений можно проверить через <a href="../../another/base/#buffs"><code>/buffs</code></a>. Настой бодрствующего духа увеличивает награду за сообщение, а обычный кофе восстанавливает израсходованный лимит.</p>
 <h2 id="catalog">📦 Каталог предметов<a class="headerlink" href="#catalog" title="Permanent link">¶</a></h2>
 <p>Введите <code>/items</code>, чтобы открыть общий каталог.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/items.png" data-title="Каталог предметов Discord с кнопкой поиска" data-desc-position="bottom"><img alt="Каталог предметов Discord с кнопкой поиска" src="../img/items.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/catalog-current.jpg" data-title="Первая страница каталога с настоем, печатью и кнопкой поиска" data-desc-position="bottom"><img alt="Первая страница каталога с настоем, печатью и кнопкой поиска" src="../img/catalog-current.jpg"></a></p>
 <p>Выберите предмет в списке. В карточке указаны описание, ID и тег.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/item.png" data-title="Карточка предмета «Очки активности»" data-desc-position="bottom"><img alt="Карточка предмета «Очки активности»" src="../img/item.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/infusion.jpg" data-title="Карточка настоя бодрствующего духа" data-desc-position="bottom"><img alt="Карточка настоя бодрствующего духа" src="../img/infusion.jpg"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/seer-seal.jpg" data-title="Карточка печати провидца" data-desc-position="bottom"><img alt="Карточка печати провидца" src="../img/seer-seal.jpg"></a></p>
 <h2 id="search">🔍 Поиск предметов<a class="headerlink" href="#search" title="Permanent link">¶</a></h2>
 <p>Нажмите <code>Поиск</code> в списке предметов, введите название, тег или ID и нажмите <code>Отправить</code>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/search.png" data-title="Форма поиска предметов по названию, тегу или ID" data-desc-position="bottom"><img alt="Форма поиска предметов по названию, тегу или ID" src="../img/search.png"></a></p>
