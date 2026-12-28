@@ -15,6 +15,13 @@ nav:
           - 🏠 Основное: beyonder/base.md
           - 📚 Вики: beyonder/wiki.md
       - ⚡ Активность: activity/base.md
+      - ❔ Викторина: question/base.md
+      - 🏛️ Организации:
+          - 🏠 Основное: organ/base.md
+          - ⛩️ Стать участником: organ/start.md
+          - 🏯 Управление организацией: organ/myorgan.md
+          - 🎎 Управление участниками: organ/members.md
+      - 📰 Газеты: newspaper/base.md
       - 🎒 Предметы: items/base.md
       - 🏆 Достижения: achievement/base.md
       - 🛒 Магазин: shop/base.md

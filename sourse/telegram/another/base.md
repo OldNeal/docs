@@ -3,7 +3,7 @@
 
 Отправьте `/menu`, чтобы открыть главное меню бота. В группе и супергруппе кнопка `💬 Чат` открывает [карточку текущего чата](../chat/base.md#card). Кнопка `🎟 Промокод` ведёт к [вводу кода](../promocode/base.md#activate) в личном чате.
 
-![Главное меню Telegram-бота](./img/menu-current.png)
+![Главное меню Telegram-бота](./img/main-menu.png)
 
 ![Стрелка указывает на кнопку «Чат» в главном меню группы](./img/menu-group.png){ .screenshot-arrow .screenshot-arrow-menu }
 

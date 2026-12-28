@@ -8,7 +8,7 @@
 - `/kill` — [☠️ Потерять контроль](../beyonder/base.md#kill)
 
 - `/achievements` — [🏆 Посмотреть достижения](../achievement/base.md#collection)
-- `/question`, `/quiz` — ❔ Открыть меню викторины, статистики и лимитов ответов
+- `/question`, `/quiz` — [❔ Открыть меню викторины, статистики и лимитов ответов](../question/base.md#menu)
 - `/activity_limits` — [⚡ Посмотреть дневной лимит активности](../activity/base.md#points)
 - `/shop` — [🛒 Открыть магазин](../shop/base.md#buy)
 - `/promo` — [🎟 Активировать промокод](../promocode/base.md#activate)
@@ -26,14 +26,14 @@
 
 ## 🏛️ Организации и газеты
 
-- `/organ menu`, `/organ my` — 🏛️ Открыть меню организаций или свою организацию
+- `/organ menu`, `/organ my` — [🏛️ Открыть меню организаций или свою организацию](../organ/base.md#menu)
 - `/organ info`, `/organ member`, `/organ members`, `/organ description` — 🏯 Посмотреть организацию, участника, список участников или описание
 - `/organ list`, `/organ search`, `/organ top`, `/organ top_days` — 🔍 Найти организацию или посмотреть рейтинги
 - `/organ create`, `/organ login`, `/organ exit` — ⛩️ Создать организацию, вступить в неё или выйти
 - `/organ settings`, `/organ chronicle` — ⚙️ Открыть настройки или летопись своей организации
 - `/organ uprank`, `/organ downrank`, `/organ kick`, `/organ title`, `/organ title_delete` — 🎎 Управлять участниками и их титулами при наличии прав
 - `/organ give`, `/organ capture`, `/organ delete` — 👑 Передать организацию, захватить власть или удалить её при соблюдении условий
-- `/newspaper`, `/newspaper_search` — 📰 Открыть меню газет или найти газету по названию
+- `/newspaper`, `/newspaper_search` — [📰 Открыть меню газет или найти газету по названию](../newspaper/base.md#menu)
 - `/sub`, `/unsub` — 🔔 Подписаться на газету или отписаться по её ID
 - `/make`, `/fire`, `/notify` — ✒️ Управлять редакторами газеты или выпустить новость при наличии прав
 
